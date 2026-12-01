@@ -22,3 +22,6 @@ original/
 
 # macOS
 .DS_Store
+
+# Rendering README.qmd writes the report here too; the tracked copy is report/.
+/coppock_ekins_kirby_2018_report.pdf

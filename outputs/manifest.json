@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-12-05T03:57:57Z",
+  "folder": "10.1561_100.00016112",
+  "doi": "10.1561/100.00016112",
+  "prep": {
+    "deposit": {
+      "status": "cached",
+      "output": "original/dv_df.rdata"
+    }
+  },
+  "replications": {
+    "tab_1": {
+      "status": "ok",
+      "artifact": "outputs/tab_1.html",
+      "format": "html"
+    },
+    "tab_3": {
+      "status": "ok",
+      "artifact": "outputs/tab_3.html",
+      "format": "html"
+    },
+    "tab_4": {
+      "status": "ok",
+      "artifact": "outputs/tab_4.html",
+      "format": "html"
+    },
+    "tab_5": {
+      "status": "ok",
+      "artifact": "outputs/tab_5.html",
+      "format": "html"
+    },
+    "tab_6": {
+      "status": "ok",
+      "artifact": "outputs/tab_6.html",
+      "format": "html"
+    },
+    "tab_7": {
+      "status": "ok",
+      "artifact": "outputs/tab_7.html",
+      "format": "html"
+    },
+    "tab_8": {
+      "status": "ok",
+      "artifact": "outputs/tab_8.html",
+      "format": "html"
+    },
+    "tab_9": {
+      "status": "ok",
+      "artifact": "outputs/tab_9.html",
+      "format": "html"
+    },
+    "tab_11": {
+      "status": "ok",
+      "artifact": "outputs/tab_11.html",
+      "format": "html"
+    },
+    "fig_1": {
+      "status": "ok",
+      "artifact": "outputs/fig_1.png",
+      "format": "ggplot"
+    },
+    "fig_2": {
+      "status": "ok",
+      "artifact": "outputs/fig_2.png",
+      "format": "ggplot"
+    }
+  },
+  "study_repo": "active-maintenance-aec/coppock_ekins_kirby_2018",
+  "study_folder": "coppock_ekins_kirby_2018"
+}

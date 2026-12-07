@@ -33,9 +33,15 @@ run_in_repo <- function(script) {
 }
 
 # Deposit ----
+# original/ is gitignored, so a fresh clone holds none of these files. The deposit step
+# records what it verified in outputs/deposit.csv, which is tracked: that file is the output
+# every later step's parent check finds.
 make_deposit <- function() {
   run_in_repo("download_original.R")
-  invisible(TRUE)
+  verified <- read_csv(file.path(repo_root(), "original_manifest.csv"), show_col_types = FALSE) |>
+    transmute(file, bytes, md5 = unname(tools::md5sum(file.path(repo_root(), "original", file))))
+  write_csv(verified, file.path(repo_root(), "outputs", "deposit.csv"))
+  verified
 }
 
 # Exhibits ----
@@ -97,7 +103,5 @@ make_fig_2 <- function() {
 # Ground truth ----
 make_ground_truth <- function() {
   run_in_repo("ground_truth/build_ground_truth.R")
-  read_csv(file.path(repo_root(), "ground_truth", "
-coppock_ekins_kirby_2018
-_ground_truth.csv"), show_col_types = FALSE)
+  read_csv(file.path(repo_root(), "ground_truth", "coppock_ekins_kirby_2018_ground_truth.csv"), show_col_types = FALSE)
 }

@@ -104,26 +104,7 @@ steps:
     description: Verify every file of the deposited archive against its checksum
     code: replicate_everything/steps.R
     outputs:
-      - original/dv_df.rdata
-      - original/elite_opeds_cleaned.RData
-      - original/mturk_opeds_cleaned.RData
-      - original/opeds_agreement.R
-      - original/opeds_appendix_attrition.R
-      - original/opeds_appendix_demographics.R
-      - original/opeds_appendix_distractor.R
-      - original/opeds_appendix_heatmaps.R
-      - original/opeds_appendix_mj.R
-      - original/opeds_compare_samples.R
-      - original/opeds_compliance.R
-      - original/opeds_het_fx_age_analysis.R
-      - original/opeds_het_fx_analysis.R
-      - original/opeds_main_analysis.R
-      - original/opeds_monkey.R
-      - original/opeds_persistence.R
-      - original/opeds_persistence_pid.R
-      - original/opeds_recontact_rates.R
-      - original/opeds_source.R
-      - original/README.txt
+      - outputs/deposit.csv
   - id: tab_1
     type: table
     label: Table 1

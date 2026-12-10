@@ -18,7 +18,8 @@ paper:
     to the published article are listed in https://github.com/active-maintenance-aec/coppock_ekins_kirby_2018/blob/main/coppock_ekins_kirby_2018_errata.pdf
   dependencies:
     - estimatr
-    - excheckr
+    - name: excheckr
+      github: acoppock/excheckr
     - here
     - kableExtra
     - knitr

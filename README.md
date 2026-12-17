@@ -541,16 +541,16 @@ nothing in it drifted in the eight years since deposit.
 
 # R environment
 
-| Component    | Version |
-|:-------------|:--------|
-| R            | 4.6.2   |
-| tidyverse    | 2.0.0   |
-| estimatr     | 2.0.1   |
-| lmtest       | 0.9.40  |
-| modelsummary | 2.6.0   |
-| knitr        | 1.52    |
-| kableExtra   | 1.4.1   |
-| here         | 1.0.2   |
+| Component    | Version    |
+|:-------------|:-----------|
+| R            | 4.6.1      |
+| tidyverse    | 2.0.0      |
+| estimatr     | 2.0.1.9000 |
+| lmtest       | 0.9.40     |
+| modelsummary | 2.6.0      |
+| knitr        | 1.52       |
+| kableExtra   | 1.4.1      |
+| here         | 1.0.2      |
 
 Environment this report was rendered in.
 

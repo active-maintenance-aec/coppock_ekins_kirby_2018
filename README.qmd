@@ -8,6 +8,13 @@ format:
     toc: true
   pdf:
     output-file: coppock_ekins_kirby_2018_report.pdf
+    # Long file names in inline code have no break points, so they ran past the margin:
+    # allow a line break after every underscore, and let URLs break anywhere.
+    include-in-header:
+      text: |
+        \usepackage{xurl}
+        \let\oldunderscore\_
+        \renewcommand{\_}{\oldunderscore\allowbreak}
     toc: true
     toc-depth: 2
     number-sections: true
@@ -182,8 +189,11 @@ tibble(
   )
 ) |>
   kable(booktabs = TRUE, caption = "Deposited scripts and their status under R 4.6.0.") |>
-  latex_only(\(k) kable_styling(k, latex_options = c("striped", "hold_position", "scale_down"),
-                                font_size = 8))
+  latex_only(\(k) kable_styling(k, latex_options = c("striped", "hold_position"),
+                                font_size = 8) |>
+    column_spec(1, width = "4.4cm") |>
+    column_spec(2, width = "5.2cm") |>
+    column_spec(3, width = "3.6cm"))
 ```
 
 Four things are worth recording beyond the single error.
@@ -282,7 +292,10 @@ gt |>
                 c("Table 1", "Table 3", "Table 4", "Table 5", "Table 6",
                   "Table 7", "Table 8", "Table 9", "Table 11", "Text"))) |>
   kable(booktabs = TRUE, caption = "Ground truth coverage by published table.") |>
-  latex_only(\(k) kable_styling(k, latex_options = c("striped", "hold_position")))
+  latex_only(\(k) k |>
+    kable_styling(latex_options = c("striped", "hold_position"), font_size = 8) |>
+    column_spec(1, width = "2.2cm") |>
+    column_spec(2:7, width = "1.6cm"))
 ```
 
 Coverage is every estimate, standard error, constant, R-squared and N printed in Tables 1, 3, 4, 5, 6, 7, 8, 9 and 11, which is all `r n_float_cells` of their cells, plus every quantity the body text states. Table 2 lists the op-eds and prints no number at all. Table 10 is a hand-assembled circulation table built from an auditing bureau's figures, two publishers' internal surveys and a readership share the article assumes, none of which is in the deposit or could be; it is extracted and classified but not claimed. Figures 1 and 2 print no numbers on their faces, and each still asserts a countable quantity: 54 party-specific estimates and 130 group means respectively, both checked.
